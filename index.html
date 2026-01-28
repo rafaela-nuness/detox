@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini E-commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="navbar">
+      <div class="logo">Sabor Tropical</div>
+    </div>
+  </header>
+
+  <!-- HERO/BANNER -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">Ofertas Especiais</span>
+      <h1 class="hero-title">Sucos Naturais<br>100% Orgânicos</h1>
+      <p class="hero-text">Descubra o sabor autêntico de frutas frescas selecionadas. Saudável, natural e delicioso.</p>
+    </div>
+    <div class="hero-image">
+      <div class="hero-decoration">
+        <div class="fruit-circle circle-1"></div>
+        <div class="fruit-circle circle-2"></div>
+        <div class="fruit-circle circle-3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTAINER PRINCIPAL -->
+  <div class="container">
+
+    <!-- CATÁLOGO -->
+    <div id="produtos">
+      <!-- produtos - JavaScript -->
+    </div>
+
+    <!-- CARRINHO -->
+    <div id="carrinho">
+      <h2>Carrinho</h2>
+      <div id="carrinho-container">
+        <p>Seu carrinho está vazio.</p>
+      </div>
+      <div id="total-container" style="display: none;">
+        <hr style="margin: 20px 0; border: none; border-top: 1px solid #e5e5e0;">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <strong style="font-size: 1.3rem; color: #1a3a2e;">Total:</strong>
+          <span id="total" style="font-size: 2rem; font-weight: 700; color: #1a3a2e; font-family: 'Playfair Display', serif;">0.00</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  
+  
+  <script src="app.js"></script>
+
+</body>
+</html>
